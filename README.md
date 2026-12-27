@@ -5,20 +5,27 @@
 - 仓库地址：<https://github.com/brmsl/whale-memory-modules>
 - 模块索引：<https://raw.githubusercontent.com/brmsl/whale-memory-modules/main/index.json>
 - 模块目录：根目录下的 `*.whalemod`
+- 模块配套安装包：Releases 里的 `a11y-v1`（`talkback.apk`）
 
 ## 当前模块
 
-| 模块 ID | 名称 | 版本 | 文件 |
-| --- | --- | --- | --- |
-| `wechat` | 微信读写 | 1.0.0 | `wechat.whalemod` |
-| `modelapi` | 模型对接 API | 1.0.0 | `modelapi.whalemod` |
+| 模块 ID | 名称 | 版本 | 文件 | 最低主程序 |
+| --- | --- | --- | --- | --- |
+| `wechat` | 微信读写 | 1.1.0 | `wechat.whalemod` | 2.1.8 |
+| `modelapi` | 模型对接 API | 1.0.0 | `modelapi.whalemod` | 2.1.3 |
+
+## 微信读写 1.1.0 配套屏幕朗读（TalkBack）
+
+- 模块清单 `companions` 声明屏幕朗读 `TalkBack`（`com.google.android.marvin.talkback`）。
+- 主程序安装/更新微信读写后检测设备是否已安装 TalkBack；没装会提示安装并显示一次开启教程，已安装则不显示。
+- 配套安装包放在本仓库 Releases 的 `a11y-v1` 标签下，主程序按需下载并校验大小、SHA-256 后调系统安装界面。
+- 卸载微信读写模块时，会一并卸载已安装的 TalkBack（系统卸载确认界面）。
+- 教程状态记录在 `<数据目录>/wechat/a11y_tutorial.json`，每次重新安装微信读写会重置。
 
 ## 安装方式
 
-1. 安装 2.1.3 及以上版本的主程序 APK（只含主程序，不含模块）。
+1. 安装 2.1.8 及以上版本的主程序 APK（只含主程序，不含模块）。
 2. 打开「设置 → 模块」，在模块仓库中安装需要的模块，或下载 `.whalemod` 后用「安装模块包」从本地安装。
 3. 模块可单独停用、启用、卸载；卸载不会删除主程序的记忆数据。
 
 模块包是 zip 结构的 `.whalemod` 文件，必须包含 `module.json`。
-
-
