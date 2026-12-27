@@ -4,7 +4,7 @@
   "name": "金鱼记忆V2 模块仓库",
   "repo": "https://github.com/brmsl/whale-memory-modules",
   "baseUrl": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main",
-  "updated": "2026-12-28T01:30:00+08:00",
+  "updated": "2026-12-28T01:52:00+08:00",
   "modules": [
     {
       "id": "wechat",
@@ -27,12 +27,12 @@
       "id": "modelapi",
       "name": "模型对接 API",
       "sub": "模型对接模块",
-      "version": "1.0.1",
-      "description": "模型对接 API 模块：同进程驱动模型对话，按「私聊」「群·群名」路由对话。1.0.1 修复：补上豆包包名可见性查询与 context 包检测，修复 Android 11+ 上把已安装豆包误判为未安装、模块一直显示未就绪的问题。",
+      "version": "1.0.2",
+      "description": "模型对接 API 模块：同进程驱动模型对话，按「私聊」「群·群名」路由对话。1.0.2 修复：豆包悬浮小窗内改用无障碍点击/滚动与「回到底部」按钮，不再用整屏坐标滑动，避免滑到微信上；对话抽屉/切换也改用无障碍点击。",
       "file": "modelapi.whalemod",
       "url": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main/modelapi.whalemod",
-      "size": 12048,
-      "sha256": "5c545be54a1bad9d93f7de2280dd571da202acaab0fccbf2fc682f42ad108efb",
+      "size": 13908,
+      "sha256": "b126d000371b9c7d71391b606799efc07d35ad5a3ea7b37311f3da32d5edf55f",
       "minHostVersion": "2.1.10",
       "dependencies": {}
     }

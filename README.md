@@ -12,7 +12,7 @@
 | 模块 ID | 名称 | 版本 | 文件 | 最低主程序 |
 | --- | --- | --- | --- | --- |
 | `wechat` | 微信读写 | 1.1.1 | `wechat.whalemod` | 2.1.8 |
-| `modelapi` | 模型对接 API | 1.0.1 | `modelapi.whalemod` | 2.1.10 |
+| `modelapi` | 模型对接 API | 1.0.2 | `modelapi.whalemod` | 2.1.10 |
 
 ## 微信读写 1.1.x 配套屏幕朗读（TalkBack）
 
@@ -28,6 +28,12 @@
 - 主程序 2.1.10 的 AndroidManifest 增加 `com.larus.nova`（豆包）、`com.tencent.mm`（微信）、`com.google.android.marvin.talkback`（屏幕朗读）的 `<queries>` 包可见性声明。
 - 模型对接 API 1.0.1 的 `available()` 在 `app.getAppName` 受 Android 11+ 包可见性限制返回空时，改用 `context.getPackageManager().getPackageInfo("com.larus.nova", 0)` 复核，避免把已安装的豆包误判为未安装，导致模块一直显示“未就绪”。
 - 该版本要求主程序 2.1.10 及以上（旧主程序缺少 queries 时仍可能无法就绪）。
+
+## 模型对接 API 1.0.2（悬浮窗滑动修复）
+
+- 华为平板豆包悬浮小窗会把窗口缩小渲染，但无障碍节点仍是未缩放的窗口内部逻辑坐标（例如窗口逻辑 1024×1477，屏幕上只显示约 600×847）。旧版按整屏/根节点坐标做 `swipe/click`，会滑到或点到背后的微信上。
+- 1.0.2 在悬浮窗内不再使用屏幕坐标：滚动改为先点豆包自己的「回到底部」按钮，其次对 `message_list` 执行无障碍 `ACTION_SCROLL_FORWARD`；对话列表、抽屉开关、切换对话等改用无障碍 `ACTION_CLICK`/`ACTION_SCROLL_FORWARD`，只有豆包全屏前台时才允许坐标兜底。
+- 需配合主程序 2.1.10+ 使用。
 
 ## 安装方式
 
