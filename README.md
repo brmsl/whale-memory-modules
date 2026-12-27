@@ -12,7 +12,7 @@
 | 模块 ID | 名称 | 版本 | 文件 | 最低主程序 |
 | --- | --- | --- | --- | --- |
 | `wechat` | 微信读写 | 1.1.1 | `wechat.whalemod` | 2.1.8 |
-| `modelapi` | 模型对接 API | 1.0.0 | `modelapi.whalemod` | 2.1.3 |
+| `modelapi` | 模型对接 API | 1.0.1 | `modelapi.whalemod` | 2.1.10 |
 
 ## 微信读写 1.1.x 配套屏幕朗读（TalkBack）
 
@@ -22,6 +22,12 @@
 - 卸载微信读写模块时，会一并卸载已安装的 TalkBack（系统卸载确认界面）。
 - 教程状态记录在 `<数据目录>/wechat/a11y_tutorial.json`，每次重新安装微信读写会重置。
 - 1.1.1 修复：桥接优先读取当前模块所在数据根目录的 `data/wechat/runtime.json`，避免旧目录残留的 `runtime.json` 把桥接状态写到错误目录，导致宿主显示“桥接没在运行 / 无障碍未开启”。
+
+## 模型对接 API 1.0.1 修复
+
+- 主程序 2.1.10 的 AndroidManifest 增加 `com.larus.nova`（豆包）、`com.tencent.mm`（微信）、`com.google.android.marvin.talkback`（屏幕朗读）的 `<queries>` 包可见性声明。
+- 模型对接 API 1.0.1 的 `available()` 在 `app.getAppName` 受 Android 11+ 包可见性限制返回空时，改用 `context.getPackageManager().getPackageInfo("com.larus.nova", 0)` 复核，避免把已安装的豆包误判为未安装，导致模块一直显示“未就绪”。
+- 该版本要求主程序 2.1.10 及以上（旧主程序缺少 queries 时仍可能无法就绪）。
 
 ## 安装方式
 
