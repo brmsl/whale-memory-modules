@@ -4,18 +4,18 @@
   "name": "金鱼记忆V2 模块仓库",
   "repo": "https://github.com/brmsl/whale-memory-modules",
   "baseUrl": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main",
-  "updated": "2026-12-28T01:52:00+08:00",
+  "updated": "2026-12-28T20:30:00+08:00",
   "modules": [
     {
       "id": "wechat",
       "name": "微信读写",
       "sub": "鲸鲸模块",
-      "version": "1.1.1",
-      "description": "微信读写模块：无障碍读微信、代回微信、应用外红色悬浮状态窗、图片转剪贴板、表情包发送；内置屏幕朗读（TalkBack）安装检测、一次性教程，卸载模块时一并卸载；修复旧数据目录 runtime.json 导致桥接状态读不到的问题。",
+      "version": "1.2.0",
+      "description": "微信读写模块：无障碍读微信、代回微信、应用外红色悬浮状态窗、图片转剪贴板、表情包发送；1.2.0 新增通知/弹窗触发（微信不在前台或停在别的聊天时，白名单私聊/白名单群聊命中 @我或关键词后自动点通知跳进聊天并回复）；屏幕朗读（TalkBack）需在系统无障碍中开启（原生鲸鲸同样依赖），模块页会检测并提示开启/安装；桥接增加实例令牌，旧实例自动退出避免重复回复；聊天列表页搜索框不再误判为聊天输入框。",
       "file": "wechat.whalemod",
       "url": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main/wechat.whalemod",
-      "size": 4866557,
-      "sha256": "96f16d61313696700e9afc1361164843c94b0a10a0cdc4d477ec26538dd79edf",
+      "size": 4871970,
+      "sha256": "a6a6820433362d637a447c643d67fc640af8f9254dc1b0bd698125061956f8af",
       "minHostVersion": "2.1.8",
       "dependencies": {
         "optional": [
