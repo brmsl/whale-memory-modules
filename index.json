@@ -4,18 +4,18 @@
   "name": "金鱼记忆V2 模块仓库",
   "repo": "https://github.com/brmsl/whale-memory-modules",
   "baseUrl": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main",
-  "updated": "2026-12-28T20:30:00+08:00",
+  "updated": "2026-12-28T21:15:00+08:00",
   "modules": [
     {
       "id": "wechat",
       "name": "微信读写",
       "sub": "鲸鲸模块",
-      "version": "1.2.0",
-      "description": "微信读写模块：无障碍读微信、代回微信、应用外红色悬浮状态窗、图片转剪贴板、表情包发送；1.2.0 新增通知/弹窗触发（微信不在前台或停在别的聊天时，白名单私聊/白名单群聊命中 @我或关键词后自动点通知跳进聊天并回复）；屏幕朗读（TalkBack）需在系统无障碍中开启（原生鲸鲸同样依赖），模块页会检测并提示开启/安装；桥接增加实例令牌，旧实例自动退出避免重复回复；聊天列表页搜索框不再误判为聊天输入框。",
+      "version": "1.2.1",
+      "description": "微信读写模块：无障碍读微信、代回微信、应用外红色悬浮状态窗、图片转剪贴板、表情包发送；1.2.0 新增通知/弹窗触发（微信不在前台或停在别的聊天时，白名单私聊/白名单群聊命中 @我或关键词后自动点通知跳进聊天并回复）；屏幕朗读（TalkBack）需在系统无障碍中开启（原生鲸鲸同样依赖），模块页会检测并提示开启/安装；桥接增加实例令牌，旧实例自动退出避免重复回复；聊天列表页搜索框不再误判为聊天输入框。1.2.1 修复：群聊名称识别会去掉标题/通知末尾的群成员人数（如「群名(5)」「群名（5人）」「群名 5」），只保留真正的群名，白名单、搜索和记忆 scope 统一用去掉人数后的群名。",
       "file": "wechat.whalemod",
       "url": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main/wechat.whalemod",
-      "size": 4871970,
-      "sha256": "a6a6820433362d637a447c643d67fc640af8f9254dc1b0bd698125061956f8af",
+      "size": 4872525,
+      "sha256": "d226bd7998c2dfa30407caf4d5fef5a96b944ad4f3adb34e501e1e0e05d83109",
       "minHostVersion": "2.1.8",
       "dependencies": {
         "optional": [
