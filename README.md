@@ -5,15 +5,16 @@
 - 仓库地址：<https://github.com/brmsl/whale-memory-modules>
 - 模块索引：<https://raw.githubusercontent.com/brmsl/whale-memory-modules/main/index.json>
 - 模块目录：根目录下的 `*.whalemod`
-- 模块配套安装包：Releases 里的 `a11y-v1`（`talkback.apk`）
+- **上传即生效**：只要把 `.whalemod` 上传到根目录，GitHub Action 会自动扫描包内 `module.json` 并更新 `index.json`，不需要手动改索引。
+- 模块清单可增量声明：一句话简介 `summary`、权限 `permissions` / `androidPermissions`、依赖 `requires`、事件钩子 `hooks`、界面扩展位 `ui`、同步/备份 `storage`；旧模块不填也能继续用。
 
 ## 当前模块
 
 | 模块 ID | 名称 | 版本 | 文件 | 最低主程序 |
 | --- | --- | --- | --- | --- |
-| `wechat` | 微信读写 | 1.3.0 | `wechat.whalemod` | 2.1.22 |
-| `modelapi` | 模型对接 API | 1.0.2 | `modelapi.whalemod` | 2.1.10 |
-| `emotion` | 情绪系统 | 1.0.0 | `emotion.whalemod` | 2.1.22 |
+| `wechat` | 微信读写 | 1.3.1 | `wechat.whalemod` | 2.1.22 |
+| `modelapi` | 模型对接 API | 1.0.3 | `modelapi.whalemod` | 2.1.10 |
+| `emotion` | 情绪系统 | 1.0.1 | `emotion.whalemod` | 2.1.22 |
 
 ## 情绪系统 1.0.0（新模块）
 

@@ -4,19 +4,66 @@
   "name": "金鱼记忆V2 模块仓库",
   "repo": "https://github.com/brmsl/whale-memory-modules",
   "baseUrl": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main",
-  "updated": "2026-12-30T10:00:00+08:00",
+  "updated": "2026-12-30T01:30:49+08:00",
   "modules": [
     {
       "id": "wechat",
       "name": "微信读写",
       "sub": "鲸鲸模块",
-      "version": "1.3.0",
-      "description": "微信读写模块：无障碍读微信、代回微信、应用外红色悬浮状态窗、图片转剪贴板、表情包发送；1.2.0 新增通知/弹窗触发（微信不在前台或停在别的聊天时，白名单私聊/白名单群聊命中 @我或关键词后自动点通知跳进聊天并回复）；屏幕朗读（TalkBack）需在系统无障碍中开启（原生鲸鲸同样依赖），模块页会检测并提示开启/安装；桥接增加实例令牌，旧实例自动退出避免重复回复；聊天列表页搜索框不再误判为聊天输入框。1.2.1 修复：群聊名称识别会去掉标题/通知末尾的群成员人数（如「群名(5)」「群名（5人）」「群名 5」），只保留真正的群名，白名单、搜索和记忆 scope 统一用去掉人数后的群名。 1.2.2 新增：微信模块内置手机版鲸鲸 7 套默认/预设人设（鲸鲸标准版、白璃、宅女鲸鲸、大肥鱼、鲸鲸有性子版、贴吧老油子、吵架大赛）；新建群聊专属人设或设置群聊默认人设时可一键选用。 1.3.0 新增：群聊里 @小鲸鱼、叫名字、微信名/ID/设定名或关键词必回；「群聊响应」模式新增本地 0~1 回复欲滑块（不回的消息本地过滤不进模型）；聊过 10 句后接着聊意愿交给模型自然收尾，冷场 5 分钟重置。",
+      "version": "1.3.1",
+      "description": "无障碍读写微信，自动回复私聊和群聊",
+      "summary": "无障碍读写微信，自动回复私聊和群聊",
       "file": "wechat.whalemod",
       "url": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main/wechat.whalemod",
-      "size": 4894122,
-      "sha256": "c841ab764ea8df58cfbe826baed9b4800d3d1a0fbfe231db07779c70f8bc1767",
-      "minHostVersion": "2.1.22",
+      "size": 4893999,
+      "sha256": "0abfacc046a570b54c95651f6d4dd68287986d0f86a1e4d7094bbd03f1fde280",
+      "minHostVersion": "2.1.8",
+      "permissions": [
+        "wechat.read",
+        "wechat.send",
+        "memory.read",
+        "memory.write",
+        "chat.read",
+        "chat.write",
+        "ui.slot",
+        "network",
+        "emotion.read",
+        "module.call"
+      ],
+      "androidPermissions": [
+        "accessibility",
+        "screenreader",
+        "notification",
+        "overlay",
+        "install",
+        "notifications"
+      ],
+      "requires": [
+        {
+          "id": "modelapi",
+          "minVersion": "",
+          "optional": true
+        }
+      ],
+      "hooks": [
+        "wechat.incoming",
+        "wechat.before_reply",
+        "wechat.after_reply",
+        "proactive.tick",
+        "memory.save",
+        "sync.after"
+      ],
+      "storage": {
+        "sync": [],
+        "backup": [
+          "wechat.json"
+        ],
+        "keepDataOnUninstall": true
+      },
+      "ui": {
+        "slots": [],
+        "hide": []
+      },
       "dependencies": {
         "optional": [
           "modelapi"
@@ -27,26 +74,88 @@
       "id": "modelapi",
       "name": "模型对接 API",
       "sub": "模型对接模块",
-      "version": "1.0.2",
-      "description": "模型对接 API 模块：同进程驱动模型对话，按「私聊」「群·群名」路由对话。1.0.2 修复：豆包悬浮小窗内改用无障碍点击/滚动与「回到底部」按钮，不再用整屏坐标滑动，避免滑到微信上；对话抽屉/切换也改用无障碍点击。",
+      "version": "1.0.3",
+      "description": "在主程序内直接驱动模型对话",
+      "summary": "在主程序内直接驱动模型对话",
       "file": "modelapi.whalemod",
       "url": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main/modelapi.whalemod",
-      "size": 13908,
-      "sha256": "b126d000371b9c7d71391b606799efc07d35ad5a3ea7b37311f3da32d5edf55f",
+      "size": 13884,
+      "sha256": "4146a6f518cf258c4270a7d7df7c64ddd583b54f0c116fb3acd8f2cb512939bc",
       "minHostVersion": "2.1.10",
+      "permissions": [
+        "chat.read",
+        "chat.write",
+        "network",
+        "ui.slot"
+      ],
+      "androidPermissions": [],
+      "requires": [],
+      "hooks": [
+        "chat.before_model",
+        "chat.after_model"
+      ],
+      "storage": {
+        "sync": [],
+        "backup": [
+          "doubao.json"
+        ],
+        "keepDataOnUninstall": true
+      },
+      "ui": {
+        "slots": [],
+        "hide": []
+      },
       "dependencies": {}
     },
     {
       "id": "emotion",
       "name": "情绪系统",
       "sub": "情绪模块",
-      "version": "1.0.0",
-      "description": "情绪系统模块：八项情绪「喜、怒、哀、乐、悲、欲、平静、爱」可以同时存在、互相混合；私聊一套、群聊一套（所有群共用）；情绪涨落、回落、联动由后端模型在正常回复里用隐藏标记更新；欲随时间约 10 天从 0 涨到顶，下降由模型判断；模块页支持 7 天曲线、手动调整、重置、变化幅度和恢复速度调节；启用后原「心情」隐藏并停用。",
+      "version": "1.0.1",
+      "description": "八项情绪私聊群聊两套，模型隐藏标记更新",
+      "summary": "八项情绪私聊群聊两套，模型隐藏标记更新",
       "file": "emotion.whalemod",
       "url": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main/emotion.whalemod",
-      "size": 4924,
-      "sha256": "453260562b6a00a6938a5894a615c8579abed0e81750118742243837233915a6",
+      "size": 4866,
+      "sha256": "048299d8a831c4cc5d9c725f6d96fdc2a580a5b90b678a1dde9f6876e45a20be",
       "minHostVersion": "2.1.22",
+      "permissions": [
+        "memory.read",
+        "memory.write",
+        "emotion.read",
+        "emotion.write",
+        "ui.slot",
+        "chat.read",
+        "module.call"
+      ],
+      "androidPermissions": [],
+      "requires": [],
+      "hooks": [
+        "memory.save",
+        "diary.save",
+        "chat.before_reply",
+        "proactive.tick",
+        "sync.after"
+      ],
+      "storage": {
+        "sync": [],
+        "backup": [
+          "emotion.json"
+        ],
+        "keepDataOnUninstall": true
+      },
+      "ui": {
+        "slots": [
+          {
+            "slot": "home.status",
+            "id": "emotionStat",
+            "label": "情绪"
+          }
+        ],
+        "hide": [
+          "moodStat"
+        ]
+      },
       "dependencies": {}
     }
   ]

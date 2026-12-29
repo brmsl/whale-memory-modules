@@ -1,35 +1,35 @@
 {
   "schema": 1,
   "name": "金鱼记忆V2融合版",
-  "versionCode": 122,
-  "versionName": "2.1.22-fusion",
-  "build": "20261230-122",
-  "releaseTag": "v2.1.22",
-  "file": "jinyu-v2.1.22.apk",
-  "size": 65482402,
-  "sha256": "b3d0a46b1be3cc52710d6e078b774ae8416f1e93b876641390580f47b55b6c65",
+  "versionCode": 123,
+  "versionName": "2.1.23-fusion",
+  "build": "20261230-123",
+  "releaseTag": "v2.1.23",
+  "file": "jinyu-v2.1.23.apk",
+  "size": 65515170,
+  "sha256": "8c74c8d9cc7fee525ff72cbe7924a7cd69fbe9da905417828702ba2ebf66e8c7",
   "parts": [
     {
-      "file": "jinyu-v2.1.22.apk.part1",
-      "size": 16370601,
-      "sha256": "41fed0f28c367cda8dde74743dd5a6fc47d8082228a2a0018a9f2cfd846f609b"
+      "file": "jinyu-v2.1.23.apk.part1",
+      "size": 16378793,
+      "sha256": "fa15c2f43c27980d0072b761c5826eeae1dc3d4e78c4651cd6f30877a8cf3c9f"
     },
     {
-      "file": "jinyu-v2.1.22.apk.part2",
-      "size": 16370601,
-      "sha256": "42ba97b8b3f4645351b5683ad4c2021826a50f3cf6fa5566f8f1bd0c6fa87b18"
+      "file": "jinyu-v2.1.23.apk.part2",
+      "size": 16378793,
+      "sha256": "f34c4cd713af44841967ec19c29d932afac39d6c4d40c20463ef6cf490e04fe2"
     },
     {
-      "file": "jinyu-v2.1.22.apk.part3",
-      "size": 16370601,
-      "sha256": "c9c1f067a9a79b639418b7c75ceb160ffb43eb4cf7162ba775da020be4285251"
+      "file": "jinyu-v2.1.23.apk.part3",
+      "size": 16378793,
+      "sha256": "ed430be31c58f2b28f96b0ee9954935ea61f40f4d1b5cb2c70681d917857bebf"
     },
     {
-      "file": "jinyu-v2.1.22.apk.part4",
-      "size": 16370599,
-      "sha256": "7dfe6535d6d6911e2676e8d63dc3ef011a436d8622dba680da36b891e323ed85"
+      "file": "jinyu-v2.1.23.apk.part4",
+      "size": 16378791,
+      "sha256": "418e822715d6f41b6cf30bf93a14f275854d04bb2ef2b604b557b58491a30dd4"
     }
   ],
-  "updated": "2026-12-30T10:30:00+08:00",
-  "notes": "新增独立情绪系统模块支持：八项情绪（喜、怒、哀、乐、悲、欲、平静、爱）私聊/群聊两套状态、模型隐藏标记更新、欲 10 天自然上涨、7 天曲线、手动调整/重置、同步备份与记忆日记情绪快照；微信读写模块新增群聊 @/叫名字/关键词必回、群聊响应本地回复欲滑块与接着聊欲望自然收尾。"
+  "updated": "2026-12-30T01:34:20+08:00",
+  "notes": "模块接口优化：模块页只显示已安装模块，模块仓库独立入口并自动索引；模块清单支持简述、权限、依赖、事件钩子、界面扩展位、同步声明；缺依赖自动弹窗带下载安装；安卓系统权限统一由主程序管理；模块出错自动停用并标红，可查看详情日志、复制和导出；修复在线更新清单缓存。"
 }
