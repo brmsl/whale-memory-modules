@@ -1,35 +1,35 @@
 {
   "schema": 1,
   "name": "金鱼记忆V2融合版",
-  "versionCode": 121,
-  "versionName": "2.1.21-fusion",
-  "build": "20261229-121",
-  "releaseTag": "v2.1.21",
-  "file": "jinyu-v2.1.21.apk",
-  "size": 65453564,
-  "sha256": "1056276dd67fe2e85ad94a5db3ab9c11192d34e0c6b255826044760460786dcc",
+  "versionCode": 122,
+  "versionName": "2.1.22-fusion",
+  "build": "20261230-122",
+  "releaseTag": "v2.1.22",
+  "file": "jinyu-v2.1.22.apk",
+  "size": 65482402,
+  "sha256": "b3d0a46b1be3cc52710d6e078b774ae8416f1e93b876641390580f47b55b6c65",
   "parts": [
     {
-      "file": "jinyu-v2.1.21.apk.part1",
-      "size": 16363391.0,
-      "sha256": "2e7da845ea1c57f06932dbf5883596704ff94b3ff5255140d05f1636db9c2bff"
+      "file": "jinyu-v2.1.22.apk.part1",
+      "size": 16370601,
+      "sha256": "41fed0f28c367cda8dde74743dd5a6fc47d8082228a2a0018a9f2cfd846f609b"
     },
     {
-      "file": "jinyu-v2.1.21.apk.part2",
-      "size": 16363391.0,
-      "sha256": "d947fca536623d33dade5e947cd8ab4f653452bc12d5c801f31e844693e09745"
+      "file": "jinyu-v2.1.22.apk.part2",
+      "size": 16370601,
+      "sha256": "42ba97b8b3f4645351b5683ad4c2021826a50f3cf6fa5566f8f1bd0c6fa87b18"
     },
     {
-      "file": "jinyu-v2.1.21.apk.part3",
-      "size": 16363391.0,
-      "sha256": "28baa479a64d123e03a4d2ca8dbadfcc38898d2a4b13944f3e0c13419b373428"
+      "file": "jinyu-v2.1.22.apk.part3",
+      "size": 16370601,
+      "sha256": "c9c1f067a9a79b639418b7c75ceb160ffb43eb4cf7162ba775da020be4285251"
     },
     {
-      "file": "jinyu-v2.1.21.apk.part4",
-      "size": 16363391.0,
-      "sha256": "4bce9708bf2a99dd8bd6fb2bac6640debaef4c7e4756fbf523f901c846f0f4c0"
+      "file": "jinyu-v2.1.22.apk.part4",
+      "size": 16370599,
+      "sha256": "7dfe6535d6d6911e2676e8d63dc3ef011a436d8622dba680da36b891e323ed85"
     }
   ],
-  "updated": "2026-12-29T23:00:00+08:00",
-  "notes": "新增主程序在线更新：支持 GitHub 线上检查更新，更新清单和 APK 分片走与模块仓库同款的多线路加速，支持手动检查更新与下载安装，也可以关闭自动更新。"
+  "updated": "2026-12-30T10:30:00+08:00",
+  "notes": "新增独立情绪系统模块支持：八项情绪（喜、怒、哀、乐、悲、欲、平静、爱）私聊/群聊两套状态、模型隐藏标记更新、欲 10 天自然上涨、7 天曲线、手动调整/重置、同步备份与记忆日记情绪快照；微信读写模块新增群聊 @/叫名字/关键词必回、群聊响应本地回复欲滑块与接着聊欲望自然收尾。"
 }
