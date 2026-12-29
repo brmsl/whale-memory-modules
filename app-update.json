@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "name": "金鱼记忆V2融合版",
+  "versionCode": 121,
+  "versionName": "2.1.21-fusion",
+  "build": "20261229-121",
+  "releaseTag": "v2.1.21",
+  "file": "jinyu-v2.1.21.apk",
+  "size": 65453564,
+  "sha256": "1056276dd67fe2e85ad94a5db3ab9c11192d34e0c6b255826044760460786dcc",
+  "parts": [
+    {
+      "file": "jinyu-v2.1.21.apk.part1",
+      "size": 16363391.0,
+      "sha256": "2e7da845ea1c57f06932dbf5883596704ff94b3ff5255140d05f1636db9c2bff"
+    },
+    {
+      "file": "jinyu-v2.1.21.apk.part2",
+      "size": 16363391.0,
+      "sha256": "d947fca536623d33dade5e947cd8ab4f653452bc12d5c801f31e844693e09745"
+    },
+    {
+      "file": "jinyu-v2.1.21.apk.part3",
+      "size": 16363391.0,
+      "sha256": "28baa479a64d123e03a4d2ca8dbadfcc38898d2a4b13944f3e0c13419b373428"
+    },
+    {
+      "file": "jinyu-v2.1.21.apk.part4",
+      "size": 16363391.0,
+      "sha256": "4bce9708bf2a99dd8bd6fb2bac6640debaef4c7e4756fbf523f901c846f0f4c0"
+    }
+  ],
+  "updated": "2026-12-29T23:00:00+08:00",
+  "notes": "新增主程序在线更新：支持 GitHub 线上检查更新，更新清单和 APK 分片走与模块仓库同款的多线路加速，支持手动检查更新与下载安装，也可以关闭自动更新。"
+}
