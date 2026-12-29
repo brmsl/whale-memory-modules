@@ -4,22 +4,40 @@
   "name": "金鱼记忆V2 模块仓库",
   "repo": "https://github.com/brmsl/whale-memory-modules",
   "baseUrl": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main",
-  "updated": "2026-12-30T01:37:01+08:00",
+  "updated": "2026-12-30T01:38:06+08:00",
   "modules": [
     {
       "id": "wechat",
       "name": "微信读写",
       "sub": "鲸鲸模块",
-      "version": "1.3.0",
-      "description": "微信读写模块：无障碍读微信、代回微信、应用外红色悬浮状态窗、图片转剪贴板、表情包发送；通知/弹窗触发自动跳进聊天页回复；群聊名称自动去掉人数后缀；内置手机版鲸鲸",
-      "summary": "微信读写模块：无障碍读微信、代回微信、应用外红色悬浮状态窗、图片转剪贴板、表情包发送；通知/弹窗触发自动跳进聊天页回复；群聊名称自动去掉人数后缀；内置手机版鲸鲸",
+      "version": "1.3.1",
+      "description": "无障碍读写微信，自动回复私聊和群聊",
+      "summary": "无障碍读写微信，自动回复私聊和群聊",
       "file": "wechat.whalemod",
       "url": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main/wechat.whalemod",
-      "size": 4894122,
-      "sha256": "c841ab764ea8df58cfbe826baed9b4800d3d1a0fbfe231db07779c70f8bc1767",
+      "size": 4893999,
+      "sha256": "0abfacc046a570b54c95651f6d4dd68287986d0f86a1e4d7094bbd03f1fde280",
       "minHostVersion": "2.1.8",
-      "permissions": [],
-      "androidPermissions": [],
+      "permissions": [
+        "wechat.read",
+        "wechat.send",
+        "memory.read",
+        "memory.write",
+        "chat.read",
+        "chat.write",
+        "ui.slot",
+        "network",
+        "emotion.read",
+        "module.call"
+      ],
+      "androidPermissions": [
+        "accessibility",
+        "screenreader",
+        "notification",
+        "overlay",
+        "install",
+        "notifications"
+      ],
       "requires": [
         {
           "id": "modelapi",
@@ -27,9 +45,25 @@
           "optional": true
         }
       ],
-      "hooks": [],
-      "storage": {},
-      "ui": {},
+      "hooks": [
+        "wechat.incoming",
+        "wechat.before_reply",
+        "wechat.after_reply",
+        "proactive.tick",
+        "memory.save",
+        "sync.after"
+      ],
+      "storage": {
+        "sync": [],
+        "backup": [
+          "wechat.json"
+        ],
+        "keepDataOnUninstall": true
+      },
+      "ui": {
+        "slots": [],
+        "hide": []
+      },
       "dependencies": {
         "optional": [
           "modelapi"
