@@ -1,40 +1,40 @@
 {
   "schema": 1,
   "name": "金鱼记忆V2融合版",
-  "versionCode": 125,
-  "versionName": "2.1.25-fusion",
-  "build": "20261230-125",
-  "releaseTag": "v2.1.25",
-  "file": "jinyu-v2.1.25.apk",
-  "size": 65523362,
-  "sha256": "d20e2ab07e790fa45cd33bcf1cd95de441c2d0605b9ea325d210b667b883488b",
+  "versionCode": 129,
+  "versionName": "2.1.29-fusion",
+  "build": "20261231-129",
+  "releaseTag": "v2.1.29",
+  "file": "jinyu-v2.1.29.apk",
+  "size": 65499060,
+  "sha256": "f6e242821d8dcfd898f6cb0382184b39554598f54d3a90599aac3d71de4aca2d",
   "parts": [
     {
-      "file": "jinyu-v2.1.25.apk.part1",
-      "size": 13104673,
-      "sha256": "ee96a261afc2b23336f8f70ec3e21212c7f801304dab70f868625266f32640be"
+      "file": "jinyu-v2.1.29.apk.part1",
+      "size": 13099812,
+      "sha256": "884d5b42b036cbe9b31f62f50be7f6600236f522dc2ffb63c3739fc2a181df49"
     },
     {
-      "file": "jinyu-v2.1.25.apk.part2",
-      "size": 13104673,
-      "sha256": "16fffaaec9b84993a8066e006664ec90578a601374674b6cc127bdb92000ec46"
+      "file": "jinyu-v2.1.29.apk.part2",
+      "size": 13099812,
+      "sha256": "04b0e6a06c97973bb1158c39e9c086baf13a4c6a922302482d58509b5e5085fb"
     },
     {
-      "file": "jinyu-v2.1.25.apk.part3",
-      "size": 13104673,
-      "sha256": "822a7d3991d2818c0ec400a2b3aa8d108f19041aa08c57b268c63ba558635adf"
+      "file": "jinyu-v2.1.29.apk.part3",
+      "size": 13099812,
+      "sha256": "7553bb595bdecb07a0754864b92e21dbb8fc9997aec64c928f1c4b52fdd212f2"
     },
     {
-      "file": "jinyu-v2.1.25.apk.part4",
-      "size": 13104673,
-      "sha256": "5705fb9cc87d205395d710323106d336d089567ae41a23b6035a90c69ea7ac0f"
+      "file": "jinyu-v2.1.29.apk.part4",
+      "size": 13099812,
+      "sha256": "2edbdc9704d2e6354646c035b20f6dd31616121ba7486f4f32ec12c7f577145a"
     },
     {
-      "file": "jinyu-v2.1.25.apk.part5",
-      "size": 13104670,
-      "sha256": "44db43513301ab5874cfc7576880a0046f0103d1beb367e5b9e60b2225fea14a"
+      "file": "jinyu-v2.1.29.apk.part5",
+      "size": 13099812,
+      "sha256": "9e308df507fb33587fddf4c2cfd72fd858169aacdc5e9958d9efe35a3b075187"
     }
   ],
-  "updated": "2026-12-30T18:27:50+08:00",
-  "notes": "微信读写 1.4.0 配套宿主：回复某群期间新消息暂存，本轮结束后再补回复；其他群只记最先弹通知的一个，主人私聊最高优先；收到新消息自动亮屏；新增主人私聊微信 ID、每群主人显示名设置；模型对接 API 按群聊/私聊名独立会话。"
+  "updated": "2026-12-31T01:27:33+08:00",
+  "notes": "主人识别 + 私聊人设分层 + 非主人私聊独立记忆 + 全部模块 UI 下放进模块包（2.1.29）：主人 ID 复用全局显示名（私聊认主人；群聊每组可填主人在本群群昵称，留空跟随主人 ID）；主人私聊固定主程序人设，非主人私聊支持默认人设 + 单好友专属人设（预设填入/大文本直接改），好友专属 → 私聊默认 → 主程序人设依次兜底；私聊只走私聊人设/私聊规则/私聊记忆，群聊只走群人设/群聊规则/群聊记忆；非主人私聊只读自己 wxpriv:<好友名> 的严格记忆，不读主人/全局/其他会话记忆；微信读写/模型对接 API/情绪系统三个模块界面全部搬到各自 .whalemod 的 files/ui/，宿主只保留通用 iframe 模块 UI 容器，以后改模块 UI 只需要更新模块包。模块版本：wechat 1.4.5 / modelapi 1.0.8 / emotion 1.0.3；旧版 2.1.28 与旧模块包已备份保留。"
 }
