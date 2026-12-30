@@ -4,7 +4,7 @@
   "name": "金鱼记忆V2 模块仓库",
   "repo": "https://github.com/brmsl/whale-memory-modules",
   "baseUrl": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main",
-  "updated": "2026-12-30T01:38:06+08:00",
+  "updated": "2026-12-30T15:48:02+08:00",
   "modules": [
     {
       "id": "wechat",
@@ -74,13 +74,13 @@
       "id": "modelapi",
       "name": "模型对接 API",
       "sub": "模型对接模块",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "在主程序内直接驱动模型对话",
       "summary": "在主程序内直接驱动模型对话",
       "file": "modelapi.whalemod",
       "url": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main/modelapi.whalemod",
-      "size": 13884,
-      "sha256": "4146a6f518cf258c4270a7d7df7c64ddd583b54f0c116fb3acd8f2cb512939bc",
+      "size": 14405,
+      "sha256": "78813fc50f5e6a533ec1afcbc2aae914db5bdb56fa31501e9c675672e82a9fb1",
       "minHostVersion": "2.1.10",
       "permissions": [
         "chat.read",
