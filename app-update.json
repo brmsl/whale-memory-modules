@@ -26,8 +26,13 @@
     },
     {
       "file": "jinyu-v2.1.24.apk.part4",
-      "size": 16379815,
-      "sha256": "f559377be4e9776d374567df65f36f89ce1e853b7cbb9de53893bb36a272c9d3"
+      "size": 8190000,
+      "sha256": "678398e9584f60b207af5d475cb135e61cfd8ae6e42268d10f7aa2dd7a506b12"
+    },
+    {
+      "file": "jinyu-v2.1.24.apk.part5",
+      "size": 8189815,
+      "sha256": "24699d988117519ddc2febdabe038e8f472bb96b034b69167544259157cda3e9"
     }
   ],
   "updated": "2026-12-30T13:35:29+08:00",

@@ -4,7 +4,7 @@
   "name": "金鱼记忆V2 模块仓库",
   "repo": "https://github.com/brmsl/whale-memory-modules",
   "baseUrl": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main",
-  "updated": "2026-12-30T15:48:49+08:00",
+  "updated": "2026-12-30T13:35:09+08:00",
   "modules": [
     {
       "id": "wechat",
