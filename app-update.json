@@ -1,40 +1,40 @@
 {
   "schema": 1,
   "name": "金鱼记忆V2融合版",
-  "versionCode": 124,
-  "versionName": "2.1.24-fusion",
-  "build": "20261230-124",
-  "releaseTag": "v2.1.24",
-  "file": "jinyu-v2.1.24.apk",
-  "size": 65519266,
-  "sha256": "289eb2e172cedca326cda4632c60d38803cf5eab7237afb06fa6ccd734b4982b",
+  "versionCode": 125,
+  "versionName": "2.1.25-fusion",
+  "build": "20261230-125",
+  "releaseTag": "v2.1.25",
+  "file": "jinyu-v2.1.25.apk",
+  "size": 65523362,
+  "sha256": "d20e2ab07e790fa45cd33bcf1cd95de441c2d0605b9ea325d210b667b883488b",
   "parts": [
     {
-      "file": "jinyu-v2.1.24.apk.part1",
-      "size": 16379817,
-      "sha256": "a2e73b41ae04cc45d44a26d09add446fc156a0ebef772cf8a7da5456c532bf07"
+      "file": "jinyu-v2.1.25.apk.part1",
+      "size": 13104673,
+      "sha256": "ee96a261afc2b23336f8f70ec3e21212c7f801304dab70f868625266f32640be"
     },
     {
-      "file": "jinyu-v2.1.24.apk.part2",
-      "size": 16379817,
-      "sha256": "2ee8c207128ac5ed7c3849e4c99a75704f3a0fd4338c6bdf7060c7ec7ccdaa3b"
+      "file": "jinyu-v2.1.25.apk.part2",
+      "size": 13104673,
+      "sha256": "16fffaaec9b84993a8066e006664ec90578a601374674b6cc127bdb92000ec46"
     },
     {
-      "file": "jinyu-v2.1.24.apk.part3",
-      "size": 16379817,
-      "sha256": "d4b1c2beef90088f15e1834339ea8b38aa845c39a16ee2f9461d92c5dadb76fb"
+      "file": "jinyu-v2.1.25.apk.part3",
+      "size": 13104673,
+      "sha256": "822a7d3991d2818c0ec400a2b3aa8d108f19041aa08c57b268c63ba558635adf"
     },
     {
-      "file": "jinyu-v2.1.24.apk.part4",
-      "size": 8190000,
-      "sha256": "678398e9584f60b207af5d475cb135e61cfd8ae6e42268d10f7aa2dd7a506b12"
+      "file": "jinyu-v2.1.25.apk.part4",
+      "size": 13104673,
+      "sha256": "5705fb9cc87d205395d710323106d336d089567ae41a23b6035a90c69ea7ac0f"
     },
     {
-      "file": "jinyu-v2.1.24.apk.part5",
-      "size": 8189815,
-      "sha256": "24699d988117519ddc2febdabe038e8f472bb96b034b69167544259157cda3e9"
+      "file": "jinyu-v2.1.25.apk.part5",
+      "size": 13104670,
+      "sha256": "44db43513301ab5874cfc7576880a0046f0103d1beb367e5b9e60b2225fea14a"
     }
   ],
-  "updated": "2026-12-30T13:35:29+08:00",
-  "notes": "修复微信通知拉起和聊天切换；豆包按好友昵称/微信群名各自独立会话，会话列表上下完整翻找；群聊逐条区分发言人；通知监听被系统拦截时自动请求重绑。若系统仍拦截，请允许本应用自启动和后台活动。"
+  "updated": "2026-12-30T18:27:50+08:00",
+  "notes": "微信读写 1.4.0 配套宿主：回复某群期间新消息暂存，本轮结束后再补回复；其他群只记最先弹通知的一个，主人私聊最高优先；收到新消息自动亮屏；新增主人私聊微信 ID、每群主人显示名设置；模型对接 API 按群聊/私聊名独立会话。"
 }
