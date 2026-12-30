@@ -1,35 +1,35 @@
 {
   "schema": 1,
   "name": "金鱼记忆V2融合版",
-  "versionCode": 123,
-  "versionName": "2.1.23-fusion",
-  "build": "20261230-123",
-  "releaseTag": "v2.1.23",
-  "file": "jinyu-v2.1.23.apk",
-  "size": 65515170,
-  "sha256": "8c74c8d9cc7fee525ff72cbe7924a7cd69fbe9da905417828702ba2ebf66e8c7",
+  "versionCode": 124,
+  "versionName": "2.1.24-fusion",
+  "build": "20261230-124",
+  "releaseTag": "v2.1.24",
+  "file": "jinyu-v2.1.24.apk",
+  "size": 65519266,
+  "sha256": "289eb2e172cedca326cda4632c60d38803cf5eab7237afb06fa6ccd734b4982b",
   "parts": [
     {
-      "file": "jinyu-v2.1.23.apk.part1",
-      "size": 16378793,
-      "sha256": "fa15c2f43c27980d0072b761c5826eeae1dc3d4e78c4651cd6f30877a8cf3c9f"
+      "file": "jinyu-v2.1.24.apk.part1",
+      "size": 16379817,
+      "sha256": "a2e73b41ae04cc45d44a26d09add446fc156a0ebef772cf8a7da5456c532bf07"
     },
     {
-      "file": "jinyu-v2.1.23.apk.part2",
-      "size": 16378793,
-      "sha256": "f34c4cd713af44841967ec19c29d932afac39d6c4d40c20463ef6cf490e04fe2"
+      "file": "jinyu-v2.1.24.apk.part2",
+      "size": 16379817,
+      "sha256": "2ee8c207128ac5ed7c3849e4c99a75704f3a0fd4338c6bdf7060c7ec7ccdaa3b"
     },
     {
-      "file": "jinyu-v2.1.23.apk.part3",
-      "size": 16378793,
-      "sha256": "ed430be31c58f2b28f96b0ee9954935ea61f40f4d1b5cb2c70681d917857bebf"
+      "file": "jinyu-v2.1.24.apk.part3",
+      "size": 16379817,
+      "sha256": "d4b1c2beef90088f15e1834339ea8b38aa845c39a16ee2f9461d92c5dadb76fb"
     },
     {
-      "file": "jinyu-v2.1.23.apk.part4",
-      "size": 16378791,
-      "sha256": "418e822715d6f41b6cf30bf93a14f275854d04bb2ef2b604b557b58491a30dd4"
+      "file": "jinyu-v2.1.24.apk.part4",
+      "size": 16379815,
+      "sha256": "f559377be4e9776d374567df65f36f89ce1e853b7cbb9de53893bb36a272c9d3"
     }
   ],
-  "updated": "2026-12-30T01:34:20+08:00",
-  "notes": "模块接口优化：模块页只显示已安装模块，模块仓库独立入口并自动索引；模块清单支持简述、权限、依赖、事件钩子、界面扩展位、同步声明；缺依赖自动弹窗带下载安装；安卓系统权限统一由主程序管理；模块出错自动停用并标红，可查看详情日志、复制和导出；修复在线更新清单缓存。"
+  "updated": "2026-12-30T13:35:29+08:00",
+  "notes": "修复微信通知拉起和聊天切换；豆包按好友昵称/微信群名各自独立会话，会话列表上下完整翻找；群聊逐条区分发言人；通知监听被系统拦截时自动请求重绑。若系统仍拦截，请允许本应用自启动和后台活动。"
 }
