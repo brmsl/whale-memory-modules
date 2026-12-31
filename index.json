@@ -4,7 +4,7 @@
   "name": "金鱼记忆V2 模块仓库",
   "repo": "https://github.com/brmsl/whale-memory-modules",
   "baseUrl": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main",
-  "updated": "2026-12-31T14:47:32+08:00",
+  "updated": "2026-12-31T15:27:52+08:00",
   "modules": [
     {
       "id": "wechat",
@@ -62,7 +62,8 @@
       },
       "ui": {
         "slots": [],
-        "hide": []
+        "hide": [],
+        "entry": "files/ui/index.html"
       },
       "dependencies": {
         "optional": [
@@ -103,7 +104,8 @@
       },
       "ui": {
         "slots": [],
-        "hide": []
+        "hide": [],
+        "entry": "files/ui/index.html"
       },
       "dependencies": {}
     },
@@ -145,16 +147,11 @@
         "keepDataOnUninstall": true
       },
       "ui": {
-        "slots": [
-          {
-            "slot": "home.status",
-            "id": "emotionStat",
-            "label": "情绪"
-          }
-        ],
+        "slots": [],
         "hide": [
           "moodStat"
-        ]
+        ],
+        "entry": "files/ui/index.html"
       },
       "dependencies": {}
     }
