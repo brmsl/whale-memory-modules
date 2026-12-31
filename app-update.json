@@ -1,40 +1,40 @@
 {
   "schema": 1,
   "name": "金鱼记忆V2融合版",
-  "versionCode": 132,
-  "versionName": "2.1.32-fusion",
-  "build": "20261231-132",
-  "releaseTag": "v2.1.32",
-  "file": "jinyu-v2.1.32.apk",
-  "size": 60763266,
-  "sha256": "0921510a1a04a3d8fb0cd8b09587fc22452fec7ea931c2c45ba3d5702d320dba",
+  "versionCode": 133,
+  "versionName": "2.1.33-fusion",
+  "build": "20261231-133",
+  "releaseTag": "v2.1.33",
+  "file": "jinyu-v2.1.33.apk",
+  "size": 60779739,
+  "sha256": "3b3b590e10a51e07a9a8cff110d236abc4f7b40c45f395234d4f07ea60cc789d",
   "parts": [
     {
-      "file": "jinyu-v2.1.32.apk.part1",
-      "size": 12152654,
-      "sha256": "880b5474f04c09556574580e2c9117710a55f1f617d3a0094382609216ace2c7"
+      "file": "jinyu-v2.1.33.apk.part1",
+      "size": 12155948,
+      "sha256": "b8aff600352cfd4148faf239d9ee080e0af599a29c245d5af6ec46d1eca861b7"
     },
     {
-      "file": "jinyu-v2.1.32.apk.part2",
-      "size": 12152654,
-      "sha256": "1f3240d146af91df35e16c6489465770e77f93bd2123a1dd161ad3e97a5e909a"
+      "file": "jinyu-v2.1.33.apk.part2",
+      "size": 12155948,
+      "sha256": "d7eef057425ea0ab16c11ea53b91eebac98f0669300082df37037434517f39eb"
     },
     {
-      "file": "jinyu-v2.1.32.apk.part3",
-      "size": 12152654,
-      "sha256": "d49ace6274d2ed058a3420e1d000641d20db64a3aa514bc954292853b05256ee"
+      "file": "jinyu-v2.1.33.apk.part3",
+      "size": 12155948,
+      "sha256": "e72ee897947ee46685fbe6bd468675613e5ae51ae2b43eed56b1bcfb05f4b8ed"
     },
     {
-      "file": "jinyu-v2.1.32.apk.part4",
-      "size": 12152654,
-      "sha256": "67b1f5d3ca38d72ce32eeaac9d5f47024ce48813180f114e413551ef24eddf51"
+      "file": "jinyu-v2.1.33.apk.part4",
+      "size": 12155948,
+      "sha256": "d2fddf067d82ecef33d76f86f2d1007c37562ba8cd57b11da5812616b659dcf5"
     },
     {
-      "file": "jinyu-v2.1.32.apk.part5",
-      "size": 12152650,
-      "sha256": "a65469661701e1d6867c7c7d2c5f08bac6459e558c98867426c4640cbaa44f65"
+      "file": "jinyu-v2.1.33.apk.part5",
+      "size": 12155947,
+      "sha256": "99606228586df8e1a6fd2cdb7e15267374ca98fbbef479578190b685e1800465"
     }
   ],
-  "updated": "2026-12-31T14:47:18+08:00",
-  "notes": "2.1.32 微信重复消息修复（逐条回复 / 去掉批量合并 / 不再误复扫旧消息 / 省流首轮初始化 / 顶栏重复情绪）：微信桥接 diffNewIndex 改成长后缀-连续块匹配，窗口对不上时返回 -1 不触发回复，发送回复后不再复扫暂存，避免把前几句已答过的消息当新消息重发；彻底去掉多消息合并批量处理，新消息逐条排队、逐条调用模型、逐条回复，每条只带自己的内容；宿主的 wechatIncoming 不再接受 messages 批量数组，只处理单条 text；省流首轮/重启初始化包明确要求“只回复好”，避免豆包写长回复被丢弃、拖慢首轮；情绪模块去掉首页重复的“情绪”插槽（宿主顶栏已有情绪状态）。模块版本：wechat 1.4.8 / modelapi 1.0.11 / emotion 1.0.4；旧版 2.1.31 APK、旧 repo 分片、旧聊天目录副本与旧备份全部保留。"
+  "updated": "2026-12-31T19:53:31+08:00",
+  "notes": "2.1.33 权限自动开启与角色卡修正：主程序启动/模块变更时用 root 自动补齐本应用需要的系统权限（无障碍、屏幕朗读、通知使用权强制重绑、悬浮窗、安装未知应用、所有文件访问、后台保活、通知权限）；首次需先在 root 管理器（APatch/Magisk 等，新版 APatch 不弹授权框）里手动给本应用打开 root 授权，之后启动自动补齐，没 root 或被拒绝时仍回退原来的设置页自动跳转。修复更换人格后完整角色卡头部仍写死「# 角色卡：小鲸鱼」的问题，旧合并卡启动时自动按当前人格卡+规则卡重建（旧卡先备份）。模块版本：wechat 1.4.15 / modelapi 1.0.12 / emotion 1.0.4；旧版 2.1.32 APK、旧 repo 分片、旧聊天目录副本与旧备份全部保留。"
 }
