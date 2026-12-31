@@ -1,40 +1,40 @@
 {
   "schema": 1,
   "name": "金鱼记忆V2融合版",
-  "versionCode": 129,
-  "versionName": "2.1.29-fusion",
-  "build": "20261231-129",
-  "releaseTag": "v2.1.29",
-  "file": "jinyu-v2.1.29.apk",
-  "size": 65499060,
-  "sha256": "f6e242821d8dcfd898f6cb0382184b39554598f54d3a90599aac3d71de4aca2d",
+  "versionCode": 132,
+  "versionName": "2.1.32-fusion",
+  "build": "20261231-132",
+  "releaseTag": "v2.1.32",
+  "file": "jinyu-v2.1.32.apk",
+  "size": 60763266,
+  "sha256": "0921510a1a04a3d8fb0cd8b09587fc22452fec7ea931c2c45ba3d5702d320dba",
   "parts": [
     {
-      "file": "jinyu-v2.1.29.apk.part1",
-      "size": 13099812,
-      "sha256": "884d5b42b036cbe9b31f62f50be7f6600236f522dc2ffb63c3739fc2a181df49"
+      "file": "jinyu-v2.1.32.apk.part1",
+      "size": 12152654,
+      "sha256": "880b5474f04c09556574580e2c9117710a55f1f617d3a0094382609216ace2c7"
     },
     {
-      "file": "jinyu-v2.1.29.apk.part2",
-      "size": 13099812,
-      "sha256": "04b0e6a06c97973bb1158c39e9c086baf13a4c6a922302482d58509b5e5085fb"
+      "file": "jinyu-v2.1.32.apk.part2",
+      "size": 12152654,
+      "sha256": "1f3240d146af91df35e16c6489465770e77f93bd2123a1dd161ad3e97a5e909a"
     },
     {
-      "file": "jinyu-v2.1.29.apk.part3",
-      "size": 13099812,
-      "sha256": "7553bb595bdecb07a0754864b92e21dbb8fc9997aec64c928f1c4b52fdd212f2"
+      "file": "jinyu-v2.1.32.apk.part3",
+      "size": 12152654,
+      "sha256": "d49ace6274d2ed058a3420e1d000641d20db64a3aa514bc954292853b05256ee"
     },
     {
-      "file": "jinyu-v2.1.29.apk.part4",
-      "size": 13099812,
-      "sha256": "2edbdc9704d2e6354646c035b20f6dd31616121ba7486f4f32ec12c7f577145a"
+      "file": "jinyu-v2.1.32.apk.part4",
+      "size": 12152654,
+      "sha256": "67b1f5d3ca38d72ce32eeaac9d5f47024ce48813180f114e413551ef24eddf51"
     },
     {
-      "file": "jinyu-v2.1.29.apk.part5",
-      "size": 13099812,
-      "sha256": "9e308df507fb33587fddf4c2cfd72fd858169aacdc5e9958d9efe35a3b075187"
+      "file": "jinyu-v2.1.32.apk.part5",
+      "size": 12152650,
+      "sha256": "a65469661701e1d6867c7c7d2c5f08bac6459e558c98867426c4640cbaa44f65"
     }
   ],
-  "updated": "2026-12-31T01:27:33+08:00",
-  "notes": "主人识别 + 私聊人设分层 + 非主人私聊独立记忆 + 全部模块 UI 下放进模块包（2.1.29）：主人 ID 复用全局显示名（私聊认主人；群聊每组可填主人在本群群昵称，留空跟随主人 ID）；主人私聊固定主程序人设，非主人私聊支持默认人设 + 单好友专属人设（预设填入/大文本直接改），好友专属 → 私聊默认 → 主程序人设依次兜底；私聊只走私聊人设/私聊规则/私聊记忆，群聊只走群人设/群聊规则/群聊记忆；非主人私聊只读自己 wxpriv:<好友名> 的严格记忆，不读主人/全局/其他会话记忆；微信读写/模型对接 API/情绪系统三个模块界面全部搬到各自 .whalemod 的 files/ui/，宿主只保留通用 iframe 模块 UI 容器，以后改模块 UI 只需要更新模块包。模块版本：wechat 1.4.5 / modelapi 1.0.8 / emotion 1.0.3；旧版 2.1.28 与旧模块包已备份保留。"
+  "updated": "2026-12-31T14:47:18+08:00",
+  "notes": "2.1.32 微信重复消息修复（逐条回复 / 去掉批量合并 / 不再误复扫旧消息 / 省流首轮初始化 / 顶栏重复情绪）：微信桥接 diffNewIndex 改成长后缀-连续块匹配，窗口对不上时返回 -1 不触发回复，发送回复后不再复扫暂存，避免把前几句已答过的消息当新消息重发；彻底去掉多消息合并批量处理，新消息逐条排队、逐条调用模型、逐条回复，每条只带自己的内容；宿主的 wechatIncoming 不再接受 messages 批量数组，只处理单条 text；省流首轮/重启初始化包明确要求“只回复好”，避免豆包写长回复被丢弃、拖慢首轮；情绪模块去掉首页重复的“情绪”插槽（宿主顶栏已有情绪状态）。模块版本：wechat 1.4.8 / modelapi 1.0.11 / emotion 1.0.4；旧版 2.1.31 APK、旧 repo 分片、旧聊天目录副本与旧备份全部保留。"
 }

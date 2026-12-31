@@ -4,19 +4,19 @@
   "name": "金鱼记忆V2 模块仓库",
   "repo": "https://github.com/brmsl/whale-memory-modules",
   "baseUrl": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main",
-  "updated": "2026-12-31T01:37:03+08:00",
+  "updated": "2026-12-31T14:47:32+08:00",
   "modules": [
     {
       "id": "wechat",
       "name": "微信读写",
       "sub": "鲸鲸模块",
-      "version": "1.4.5",
+      "version": "1.4.8",
       "description": "无障碍读写微信，自动回复私聊和群聊",
       "summary": "无障碍读写微信，自动回复私聊和群聊",
       "file": "wechat.whalemod",
       "url": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main/wechat.whalemod",
-      "size": 4938356,
-      "sha256": "b4b86d655162568f269ed7bdcb6784bd3ed341782399c0152776ec14a3c25c35",
+      "size": 212947,
+      "sha256": "90e8c0079c62ace44d7cd5aa9b2eb5f6a7945ec476dbbfef92c98903812ef7a4",
       "minHostVersion": "2.1.25",
       "permissions": [
         "wechat.read",
@@ -62,8 +62,7 @@
       },
       "ui": {
         "slots": [],
-        "hide": [],
-        "entry": "files/ui/index.html"
+        "hide": []
       },
       "dependencies": {
         "optional": [
@@ -75,13 +74,13 @@
       "id": "modelapi",
       "name": "模型对接 API",
       "sub": "模型对接模块",
-      "version": "1.0.8",
+      "version": "1.0.11",
       "description": "在主程序内直接驱动模型对话",
       "summary": "在主程序内直接驱动模型对话",
       "file": "modelapi.whalemod",
       "url": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main/modelapi.whalemod",
-      "size": 24985,
-      "sha256": "a797cf5c9233eec4f96445ad1df3ee2df82d53ae5d6a00af1138f1d9b0c37b60",
+      "size": 31299,
+      "sha256": "6b388b7246074d53db92facae2852ad69a83ff15c610d5a4fc0c714f177b57f0",
       "minHostVersion": "2.1.10",
       "permissions": [
         "chat.read",
@@ -104,8 +103,7 @@
       },
       "ui": {
         "slots": [],
-        "hide": [],
-        "entry": "files/ui/index.html"
+        "hide": []
       },
       "dependencies": {}
     },
@@ -113,13 +111,13 @@
       "id": "emotion",
       "name": "情绪系统",
       "sub": "情绪模块",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "八项情绪私聊群聊两套，模型隐藏标记更新",
       "summary": "八项情绪私聊群聊两套，模型隐藏标记更新",
       "file": "emotion.whalemod",
       "url": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main/emotion.whalemod",
-      "size": 11810,
-      "sha256": "e2c8cb3f440c38cb95f9632ddac834e7e7edd1cdb4de27c96807d86a9cc5e10a",
+      "size": 11780,
+      "sha256": "47d5d7cda498ebe69a90f98b9b5aa9dcedfe9bf1f431f8f341b36f7f99aeb9cd",
       "minHostVersion": "2.1.22",
       "permissions": [
         "memory.read",
@@ -156,8 +154,7 @@
         ],
         "hide": [
           "moodStat"
-        ],
-        "entry": "files/ui/index.html"
+        ]
       },
       "dependencies": {}
     }
