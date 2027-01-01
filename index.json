@@ -4,19 +4,19 @@
   "name": "金鱼记忆V2 模块仓库",
   "repo": "https://github.com/brmsl/whale-memory-modules",
   "baseUrl": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main",
-  "updated": "2026-12-31T23:09:00+08:00",
+  "updated": "2027-01-01T14:00:59+08:00",
   "modules": [
     {
       "id": "wechat",
       "name": "微信读写",
       "sub": "鲸鲸模块",
-      "version": "1.4.15",
+      "version": "1.4.16",
       "description": "无障碍读写微信，自动回复私聊和群聊",
       "summary": "无障碍读写微信，自动回复私聊和群聊",
       "file": "wechat.whalemod",
       "url": "https://raw.githubusercontent.com/brmsl/whale-memory-modules/main/wechat.whalemod",
-      "size": 222295,
-      "sha256": "ec9ed7630a14943282342181fa8a1498b3644eebb036b680884b2a9f22e443ac",
+      "size": 224475,
+      "sha256": "45a74a338121669a3d9c381e8e93a8a8f4492439b76bf7cd35588104ca2ef47d",
       "minHostVersion": "2.1.25",
       "permissions": [
         "wechat.read",
